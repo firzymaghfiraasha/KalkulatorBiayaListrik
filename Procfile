@@ -1,0 +1,1 @@
+web: streamlit run nama_file_program --server.port=$PORT --server.address=0.0.0.0
